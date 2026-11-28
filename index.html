@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&amp;family=Newsreader:opsz,wght@6..72,200..400&amp;display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=b0a9c362">
 </head>
 <body>
 <div id="app">
@@ -107,7 +107,7 @@
     <div class="mt-svc" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 64px 40px; margin-top: clamp(80px, 8vw, 112px)">
 
       <article class="mt-card" style="min-width: 0; display: flex; flex-direction: column; gap: 32px">
-        <div class="rv-mask" style="position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: #1A1917">
+        <div class="rv-mask mt-svc-img" style="position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: #1A1917">
           <img class="mt-card-img" src="images/touch-panel.jpg" alt="A hand using a wall-mounted touch panel to control a kitchen’s lighting and systems" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 76% 50%">
         </div>
         <div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 26em">
@@ -118,7 +118,7 @@
       </article>
 
       <article class="mt-card" style="min-width: 0; display: flex; flex-direction: column; gap: 32px">
-        <div class="rv-mask rv-mask-2" style="position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: #1A1917">
+        <div class="rv-mask rv-mask-2 mt-svc-img" style="position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: #1A1917">
           <img class="mt-card-img" src="images/cinema.jpg" alt="A dedicated home cinema with a large screen, reclining seats and low wall lighting" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 46% 50%">
         </div>
         <div class="rv rv-2" style="display: flex; flex-direction: column; gap: 14px; max-width: 26em">
@@ -129,7 +129,7 @@
       </article>
 
       <article class="mt-card" style="min-width: 0; display: flex; flex-direction: column; gap: 32px">
-        <div class="rv-mask rv-mask-3" style="position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: #1A1917">
+        <div class="rv-mask rv-mask-3 mt-svc-img" style="position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: #1A1917">
           <img class="mt-card-img" src="images/equipment-rack.jpg" alt="A neatly cabled equipment rack in a dark cabinet" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% 50%">
         </div>
         <div class="rv rv-3" style="display: flex; flex-direction: column; gap: 14px; max-width: 26em">
@@ -190,14 +190,14 @@
       
     </div>
 
-    <div id="c-process-panel" role="tabpanel" aria-labelledby="{{activeTabId}}" class="pr-panel" style="margin-top: 48px; display: grid">
+    <div id="c-process-panel" role="tabpanel" aria-labelledby="{{activeTabId}}" class="pr-panel" data-on-touchstart="prTouchStart" data-on-touchend="prTouchEnd" style="margin-top: 48px; display: grid">
 
       <div aria-hidden="{{ph0}}" style="grid-area: 1 / 1; min-width: 0; opacity: {{po0}}; transform: translateY({{py0}}); pointer-events: {{ppe0}}; transition: {{pt0}}">
         <div class="pr-row" style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 48px clamp(48px, 7vw, 112px)">
           <div class="pr-img" style="flex: 1 1 560px; min-width: 0; position: relative; overflow: hidden; background: #1A1917">
             <img src="images/process-consultation.jpg" alt="A MONTRAE consultant walking through a client’s kitchen with her" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
           </div>
-          <div style="flex: 1 1 340px; min-width: 0; max-width: 26em; display: flex; flex-direction: column; justify-content: center; gap: 28px">
+          <div class="pr-text" style="flex: 1 1 340px; min-width: 0; max-width: 26em; display: flex; flex-direction: column; justify-content: center; gap: 28px">
             <span aria-hidden="true" class="pr-num" style="font-family: {{display}}; font-weight: 200; font-size: 96px; line-height: 0.9; color: #4F4A44">01</span>
             <h3 style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(34px, 3vw, 44px); line-height: 1.1; color: #F2EDE4">Consultation</h3>
             <p style="margin: 0; font-size: 16px; font-weight: 300; line-height: 1.8; letter-spacing: 0.01em; color: #B3ADA3; text-wrap: pretty">You have a vision in mind, and we'll work with you putting your concept on paper.</p>
@@ -210,7 +210,7 @@
           <div class="pr-img" style="flex: 1 1 560px; min-width: 0; position: relative; overflow: hidden; background: #1A1917">
             <img src="images/process-design.jpg" alt="A MONTRAE smart home layout drawing on a desk, with rulers and pens" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
           </div>
-          <div style="flex: 1 1 340px; min-width: 0; max-width: 26em; display: flex; flex-direction: column; justify-content: center; gap: 28px">
+          <div class="pr-text" style="flex: 1 1 340px; min-width: 0; max-width: 26em; display: flex; flex-direction: column; justify-content: center; gap: 28px">
             <span aria-hidden="true" class="pr-num" style="font-family: {{display}}; font-weight: 200; font-size: 96px; line-height: 0.9; color: #4F4A44">02</span>
             <h3 style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(34px, 3vw, 44px); line-height: 1.1; color: #F2EDE4">Design</h3>
             <p style="margin: 0; font-size: 16px; font-weight: 300; line-height: 1.8; letter-spacing: 0.01em; color: #B3ADA3; text-wrap: pretty">We turn your brief into a coordinated system design: lighting, cable routes, equipment and controls, drawn up to work with your architect and interior designer.</p>
@@ -223,7 +223,7 @@
           <div class="pr-img" style="flex: 1 1 560px; min-width: 0; position: relative; overflow: hidden; background: #1A1917">
             <img src="images/process-proposal.jpg" alt="A MONTRAE consultant taking a couple through a proposal on a tablet" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
           </div>
-          <div style="flex: 1 1 340px; min-width: 0; max-width: 26em; display: flex; flex-direction: column; justify-content: center; gap: 28px">
+          <div class="pr-text" style="flex: 1 1 340px; min-width: 0; max-width: 26em; display: flex; flex-direction: column; justify-content: center; gap: 28px">
             <span aria-hidden="true" class="pr-num" style="font-family: {{display}}; font-weight: 200; font-size: 96px; line-height: 0.9; color: #4F4A44">03</span>
             <h3 style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(34px, 3vw, 44px); line-height: 1.1; color: #F2EDE4">Proposal</h3>
             <p style="margin: 0; font-size: 16px; font-weight: 300; line-height: 1.8; letter-spacing: 0.01em; color: #B3ADA3; text-wrap: pretty">A clear, itemised specification and price, with every product and every room accounted for, so you know exactly what you’re getting before any work begins.</p>
@@ -236,7 +236,7 @@
           <div class="pr-img" style="flex: 1 1 560px; min-width: 0; position: relative; overflow: hidden; background: #1A1917">
             <img src="images/process-installation.jpg" alt="A MONTRAE engineer wiring a wall box, with dust sheets laid down" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
           </div>
-          <div style="flex: 1 1 340px; min-width: 0; max-width: 26em; display: flex; flex-direction: column; justify-content: center; gap: 28px">
+          <div class="pr-text" style="flex: 1 1 340px; min-width: 0; max-width: 26em; display: flex; flex-direction: column; justify-content: center; gap: 28px">
             <span aria-hidden="true" class="pr-num" style="font-family: {{display}}; font-weight: 200; font-size: 96px; line-height: 0.9; color: #4F4A44">04</span>
             <h3 style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(34px, 3vw, 44px); line-height: 1.1; color: #F2EDE4">Installation</h3>
             <p style="margin: 0; font-size: 16px; font-weight: 300; line-height: 1.8; letter-spacing: 0.01em; color: #B3ADA3; text-wrap: pretty">Our team carries out the work from first fix to final commissioning, keeping to your build programme and ensuring premium quality throughout.</p>
@@ -249,7 +249,7 @@
           <div class="pr-img" style="flex: 1 1 560px; min-width: 0; position: relative; overflow: hidden; background: #1A1917">
             <img src="images/process-handover.jpg" alt="A MONTRAE engineer showing a client how to use a wall panel" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
           </div>
-          <div style="flex: 1 1 340px; min-width: 0; max-width: 26em; display: flex; flex-direction: column; justify-content: center; gap: 28px">
+          <div class="pr-text" style="flex: 1 1 340px; min-width: 0; max-width: 26em; display: flex; flex-direction: column; justify-content: center; gap: 28px">
             <span aria-hidden="true" class="pr-num" style="font-family: {{display}}; font-weight: 200; font-size: 96px; line-height: 0.9; color: #4F4A44">05</span>
             <h3 style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(34px, 3vw, 44px); line-height: 1.1; color: #F2EDE4">Handover</h3>
             <p style="margin: 0; font-size: 16px; font-weight: 300; line-height: 1.8; letter-spacing: 0.01em; color: #B3ADA3; text-wrap: pretty">We walk you through every system until it feels second nature and hand over full documentation. Every installation carries our 12-month workmanship warranty, alongside each manufacturer’s own, and we stay on hand long after.</p>
@@ -259,7 +259,7 @@
 
     </div>
 
-    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 32px">
+    <div class="pr-ctl" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 32px">
       <span aria-live="polite" style="font-size: 11px; font-weight: 500; letter-spacing: 0.24em; color: #8F897F">{{counter}}</span>
       <div style="display: flex; gap: 12px">
         <button type="button" class="mt-round" aria-label="Previous stage" data-on-click="prev" disabled="{{atStart}}" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; padding: 0; border-radius: 50%; border: 1px solid #3A3733; background: transparent; cursor: pointer; opacity: {{prevOpacity}}; transition: opacity 500ms ease, border-color 500ms ease"><svg aria-hidden="true" viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: none; stroke: #F2EDE4; stroke-width: 1"><path d="M15 5l-7 7 7 7"></path></svg></button>
@@ -305,12 +305,12 @@
       <img class="px" src="images/cinema.jpg" alt="A dedicated home cinema in a finished client home" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 46% 50%; opacity: {{to1}}; transition: opacity 1400ms ease">
       <img class="px" src="images/exterior-dusk.jpg" alt="A client’s house at dusk, lit inside and out" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; opacity: {{to2}}; transition: opacity 1400ms ease">
     </div>
-    <div class="rv" style="flex: 1 1 400px; min-width: 0; box-sizing: border-box; padding: clamp(64px, 8vw, 128px) clamp(24px, 6.5vw, 104px); display: flex; flex-direction: column; justify-content: center; gap: 40px">
-      <span aria-hidden="true" style="font-family: {{display}}; font-weight: 200; font-size: 104px; line-height: 0.5; height: 44px; color: #4F4A44">“</span>
+    <div class="rv tm-copy" style="flex: 1 1 400px; min-width: 0; box-sizing: border-box; padding: clamp(64px, 8vw, 128px) clamp(24px, 6.5vw, 104px); display: flex; flex-direction: column; justify-content: center; gap: 40px">
+      <span aria-hidden="true" class="tm-mark" style="font-family: {{display}}; font-weight: 200; font-size: 104px; line-height: 0.5; height: 44px; color: #4F4A44">“</span>
       <div style="display: grid">
         <figure aria-hidden="{{th0}}" style="grid-area: 1 / 1; margin: 0; display: flex; flex-direction: column; gap: 40px; opacity: {{to0}}; transform: translateY({{ty0}}); pointer-events: {{tpe0}}; transition: opacity 900ms ease, transform 900ms cubic-bezier(0.2, 0.6, 0.2, 1)">
           <blockquote style="margin: 0; max-width: 640px">
-            <p style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; color: #F2EDE4; text-wrap: pretty">From the first meeting to the final handover, MONTRAE were exceptional. The house simply works, and you would never know how much technology sits behind the walls.</p>
+            <p class="tm-quote" style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; color: #F2EDE4; text-wrap: pretty">From the first meeting to the final handover, MONTRAE were exceptional. The house simply works, and you would never know how much technology sits behind the walls.</p>
           </blockquote>
           <figcaption style="display: flex; flex-direction: column; gap: 6px; padding-top: 24px; border-top: 1px solid #2B2926; max-width: 26em">
             <span style="font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #F2EDE4">[Client name]</span>
@@ -319,7 +319,7 @@
         </figure>
         <figure aria-hidden="{{th1}}" style="grid-area: 1 / 1; margin: 0; display: flex; flex-direction: column; gap: 40px; opacity: {{to1}}; transform: translateY({{ty1}}); pointer-events: {{tpe1}}; transition: opacity 900ms ease, transform 900ms cubic-bezier(0.2, 0.6, 0.2, 1)">
           <blockquote style="margin: 0; max-width: 640px">
-            <p style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; color: #F2EDE4; text-wrap: pretty">The cinema room has become the heart of the house. It was designed around how we actually watch films, and it has worked flawlessly since the day it was finished.</p>
+            <p class="tm-quote" style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; color: #F2EDE4; text-wrap: pretty">The cinema room has become the heart of the house. It was designed around how we actually watch films, and it has worked flawlessly since the day it was finished.</p>
           </blockquote>
           <figcaption style="display: flex; flex-direction: column; gap: 6px; padding-top: 24px; border-top: 1px solid #2B2926; max-width: 26em">
             <span style="font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #F2EDE4">[Client name]</span>
@@ -328,7 +328,7 @@
         </figure>
         <figure aria-hidden="{{th2}}" style="grid-area: 1 / 1; margin: 0; display: flex; flex-direction: column; gap: 40px; opacity: {{to2}}; transform: translateY({{ty2}}); pointer-events: {{tpe2}}; transition: opacity 900ms ease, transform 900ms cubic-bezier(0.2, 0.6, 0.2, 1)">
           <blockquote style="margin: 0; max-width: 640px">
-            <p style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; color: #F2EDE4; text-wrap: pretty">They worked alongside our architect from the early drawings, and it shows. The lighting, inside and out, looks exactly as it was meant to.</p>
+            <p class="tm-quote" style="margin: 0; font-family: {{display}}; font-weight: 300; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; color: #F2EDE4; text-wrap: pretty">They worked alongside our architect from the early drawings, and it shows. The lighting, inside and out, looks exactly as it was meant to.</p>
           </blockquote>
           <figcaption style="display: flex; flex-direction: column; gap: 6px; padding-top: 24px; border-top: 1px solid #2B2926; max-width: 26em">
             <span style="font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #F2EDE4">[Client name]</span>
@@ -504,6 +504,6 @@
 
 </div>
 </div>
-<script src="script.js" defer></script>
+<script src="script.js?v=4cab109b" defer></script>
 </body>
 </html>
