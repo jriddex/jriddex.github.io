@@ -306,6 +306,19 @@ class Component extends DCLogic {
       nextOpacity: step === last ? '0.3' : '1',
       prev: () => this.goStep(step - 1),
       next: () => this.goStep(step + 1),
+      // Swipe left/right on the stage panel (phones and tablets)
+      prTouchStart: (e) => {
+        const t = e.touches && e.touches[0];
+        if (t) { this.swipeX = t.clientX; this.swipeY = t.clientY; }
+      },
+      prTouchEnd: (e) => {
+        const t = e.changedTouches && e.changedTouches[0];
+        if (!t || this.swipeX == null) return;
+        const dx = t.clientX - this.swipeX;
+        const dy = t.clientY - this.swipeY;
+        this.swipeX = null;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) this.goStep(step + (dx < 0 ? 1 : -1));
+      },
 
       sent: !!st.sent,
       notSent: !st.sent,
